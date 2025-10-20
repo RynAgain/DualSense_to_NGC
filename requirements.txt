@@ -1,0 +1,25 @@
+# Python dependencies for DualSense to NGC adapter prototype
+
+# Controller input handling
+pygame>=2.5.0              # For DualSense input and emulator GUI
+pydualsense>=0.7.0         # DualSense-specific features (haptics, LEDs)
+
+# Alternative controller libraries (choose based on platform)
+inputs>=0.5                # Cross-platform controller input
+evdev>=1.6.0; sys_platform == 'linux'  # Linux-specific input handling
+
+# Serial communication (for future hardware testing)
+pyserial>=3.5              # Serial port communication with ESP32
+
+# Timing and performance
+numpy>=1.24.0              # Efficient array operations for signal processing
+
+# Development and testing
+pytest>=7.4.0              # Unit testing framework
+pytest-benchmark>=4.0.0    # Performance benchmarking
+black>=23.0.0              # Code formatting
+pylint>=2.17.0             # Code linting
+
+# Documentation
+sphinx>=7.0.0              # Documentation generation
+sphinx-rtd-theme>=1.3.0    # ReadTheDocs theme

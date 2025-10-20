@@ -1,0 +1,22 @@
+{
+  "button_map": {
+    "button_cross": "button_a",
+    "button_circle": "button_x",
+    "button_square": "button_b",
+    "button_triangle": "button_y",
+    "button_l1": "button_l",
+    "button_r1": "button_r",
+    "button_l3": "button_z",
+    "button_options": "button_start"
+  },
+  "main_stick_source": "left_stick",
+  "c_stick_source": "right_stick",
+  "l_trigger_source": "trigger_l2",
+  "r_trigger_source": "trigger_r2",
+  "stick_deadzone": 0.1,
+  "trigger_deadzone": 0.05,
+  "stick_sensitivity": 1.0,
+  "trigger_sensitivity": 1.0,
+  "invert_left_y": false,
+  "invert_right_y": false
+}

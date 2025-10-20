@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+
+# Documentation
+docs/_build/
+docs/_static/
+docs/_templates/
+
+# Hardware/firmware
+*.bin
+*.hex
+*.elf
+*.map
+
+# Oscilloscope/Logic Analyzer captures
+*.sal
+*.logicdata
+*.csv
+
+# Project specific
+config/local_config.json
+test_recordings/
+calibration_data/
